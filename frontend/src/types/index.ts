@@ -1,0 +1,1 @@
+export type Category = 'Food' | 'Transport' | 'Lodging' | 'Activity' | 'Other';\nexport interface Member { id: string; name: string; }\nexport interface Expense { id: string; title: string; amount: number; payerId: string; category: Category; date: string; }\nexport interface Settlement { from: string; to: string; amount: number; }
